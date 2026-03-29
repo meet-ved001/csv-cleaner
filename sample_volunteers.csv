@@ -1,0 +1,13 @@
+Name,Email,Phone,Date,Status,Role
+  john   doe ,John.Doe@Gmail.COM,416-555-1234,15-03-2024,Active,Volunteer
+MARY SMITH,mary.smith@yahoo.com,(416) 555-5678,15-04-2024,active,coordinator
+alice johnson,alice@,4165559012,"April 5, 2024",ACTIVE,volunteer
+Bob   Williams,BOB.WILLIAMS@OUTLOOK.COM,1-416-555-3456,01-05-2024,Inactive,volunteer
+  Sarah   Brown  ,sarah.brown@org.ca,416.555.7890,01-Jun-24,active,Coordinator
+JAMES WILSON,jameswilson,5550001111,20240615,active,volunteer
+mary smith,mary.smith@yahoo.com,(416) 555-5678,15-04-2024,active,coordinator
+Linda   Davis,linda.davis@community.org,,"July 4, 2024",,volunteer
+MICHAEL TAYLOR,michael.taylor@email.com,416-555-2222,20-08-2024,Active ,VOLUNTEER
+  ,,,,,
+patricia moore,patricia@moore.net,(416)5554444,09-09-2024,inactive,Coordinator
+ROBERT ANDERSON,robert.anderson@nonprofit.ca,4165556666,"October 1, 2024",active,volunteer

@@ -1,0 +1,13 @@
+Name,Email,Phone,Date,Status,Role,__duplicate__
+John Doe,john.doe@gmail.com,(416) 555-1234,2024-03-15,active,volunteer,NO
+Mary Smith,mary.smith@yahoo.com,(416) 555-5678,2024-04-15,active,coordinator,NO
+Alice Johnson,alice@,(416) 555-9012,2024-04-05,active,volunteer,NO
+Bob Williams,bob.williams@outlook.com,(416) 555-3456,2024-05-01,inactive,volunteer,NO
+Sarah Brown,sarah.brown@org.ca,(416) 555-7890,01-Jun-24,active,coordinator,NO
+James Wilson,jameswilson,(555) 000-1111,2024-06-15,active,volunteer,NO
+Mary Smith,mary.smith@yahoo.com,(416) 555-5678,2024-04-15,active,coordinator,NO
+Linda Davis,linda.davis@community.org,,2024-07-04,,volunteer,NO
+Michael Taylor,michael.taylor@email.com,(416) 555-2222,2024-08-20,active,volunteer,NO
+  ,,,,,,NO
+Patricia Moore,patricia@moore.net,(416) 555-4444,2024-09-09,inactive,coordinator,NO
+Robert Anderson,robert.anderson@nonprofit.ca,(416) 555-6666,2024-10-01,active,volunteer,NO
